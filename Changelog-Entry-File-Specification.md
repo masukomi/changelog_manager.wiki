@@ -3,11 +3,11 @@ All changelog entries are stored in `JSON` files. Alternate tools for creating c
 Example Changelog Entry
 ```
 {
-	"type":"Added",
-	"ticket":"5",
-	"url":"https://github.com/masukomi/changelog_manager/issues/5",
-	"description":"Added support for Unreleased section",
-	"tags":[]
+	"type"        : "Added",
+	"ticket"      : "5",
+	"url"         : "https://github.com/masukomi/changelog_manager/issues/5",
+	"description" : "Added support for Unreleased section",
+	"tags"        : []
 }
 ```
 
@@ -46,4 +46,4 @@ Must not include trailing newlines.
 Newline characters in the string are discouraged, but if present 
 
 ### tags
-Must be present. The value must be an array and it must contain strings, or nothing.
+The value must be an array and it must contain strings, or nothing.
