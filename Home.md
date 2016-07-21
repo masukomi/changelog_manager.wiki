@@ -1,2 +1,2 @@
-View latest [[CHANGELOG|CHANGELOG]].
-View the [[Todo List|Todo]].
+* Latest [[CHANGELOG|CHANGELOG]]
+* [[Changelog Entry File Specification]]
