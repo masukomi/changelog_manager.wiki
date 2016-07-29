@@ -1,8 +1,21 @@
-## [Unreleased]
+## [1.1.0] - 2016-07-29
 ### Added
+*  new entry creation now honors git_add setting in config file
+*  Added ChangelogConfig#write_to(path : String)
+*  ChangelogConfig now has git_add boolean option
+
+### Changed
+*  Upgraded config.json with git_add set to true
+*  Updated README with complitation improvement for macOS
+*  ChangelogDatabase now auto-writes / upgrades config file
+
+## [1.0.0] - 2016-07-28
+### Added
+*  Added support for -h / --help command line args
 * [\[8\]](https://github.com/masukomi/changelog_manager/issues/8) Now derives ticket urls from the provided ID if possible.
 
 ### Changed
+*  Switched flag for generating changelog from -l/--last to -c/--compile
 *  Changelog entries now encase ticken number in square brackets
 *  Changelog entry json files now have nillable ticket and url
 
