@@ -1,3 +1,11 @@
+## [1.2.0] - 2016-08-03
+### Added
+* [\[13\]](https://github.com/masukomi/changelog_manager/issues/13) Added support for optional personal_config.json file allowing for personal config that differs from the project's
+*  Added utils/description_by_file tool for admins
+
+### Fixed
+* [\[12\]](https://github.com/masukomi/changelog_manager/issues/12) Automatically adds config.json when created / upgraded
+
 ## [1.1.0] - 2016-07-29
 ### Added
 *  new entry creation now honors git_add setting in config file
