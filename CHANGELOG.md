@@ -1,3 +1,14 @@
+## [1.2.2] - 2017-06-10
+### Fixed
+*  src compiled but compiling changelogs was broken
+
+## [1.2.1] - 2017-06-10
+### Added
+* [\[7\]](https://github.com/masukomi/changelog_manager/issues/7) Added --with-tags=TAGS option enabling primary tag use-case
+
+### Fixed
+*  Updated syntax to compile with Crystal 0.22.0
+
 ## [1.2.0] - 2016-08-03
 ### Added
 * [\[13\]](https://github.com/masukomi/changelog_manager/issues/13) Added support for optional personal_config.json file allowing for personal config that differs from the project's
